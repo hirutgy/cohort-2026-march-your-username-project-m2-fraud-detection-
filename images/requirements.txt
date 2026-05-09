@@ -1,0 +1,12 @@
+# Modern stack for Python 3.14.3 compatibility
+pandas>=3.0.0
+numpy>=2.1.0
+matplotlib>=3.10.0
+seaborn>=0.13.2
+scikit-learn>=1.5.0
+scipy>=1.13.0
+joblib>=1.4.0
+PyYAML>=6.0.1
+jupyter>=1.1.0
+imbalanced-learn>=0.12.0
+xgboost>=1.8.0
